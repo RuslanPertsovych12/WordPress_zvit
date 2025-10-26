@@ -139,7 +139,6 @@ add_action( 'widgets_init', 'hospital_zvit_widgets_init' );
  */
 function hospital_zvit_scripts() {
 	wp_enqueue_style( 'hospital_zvit-style', get_stylesheet_uri(), array(), _S_VERSION );
-	// Enqueue built theme CSS (use absolute path segments, not './')
 	wp_enqueue_style( 'hospital_zvit-main-style', get_stylesheet_directory_uri() . '/build/css/style.css', array(), _S_VERSION );
 	wp_style_add_data( 'hospital_zvit-style', 'rtl', 'replace' );
 

@@ -13,8 +13,8 @@
         <div class="container">
             <div class="header-content">
                 <div class="logo-section">
-                    <h1>Електронний щоденник</h1>
-                    <p class="subtitle">Сучасне рішення для школи, учнів та батьків</p>
+                    <h1> <?php the_field("header_text_1") ?></h1>
+                    <p class="subtitle"> <?php the_field("header_text_2") ?></p>
                 </div>
                 <button class="theme-toggle">🌙 Темна тема</button>
             </div>
@@ -24,13 +24,13 @@
     <nav class="navigation">
         <div class="container">
             <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Головна</a></li>
-                <li><a href="#about" class="nav-link">Про навчання</a></li>
-                <li><a href="#features-grid" class="nav-link">Як проходить навчання</a></li>
-                <li><a href="#questions" class="nav-link">Питання</a></li>
-                <li><a href="#reviews" class="nav-link">Відгуки</a></li>
-                <li><a href="#contacts" class="nav-link">Контакти</a></li>
-                <li><a href="#news" class="nav-link">Новини</a></li>
+                <li><a href="#home" class="nav-link"><?php the_field("nav_link_1")?></a></li>
+                <li><a href="#about" class="nav-link"><?php the_field("nav_link_2")?></a></li>
+                <li><a href="#features-grid" class="nav-link"><?php the_field("nav_link_3")?></a></li>
+                <li><a href="#questions" class="nav-link"><?php the_field("nav_link_4")?></a></li>
+                <li><a href="#reviews" class="nav-link"><?php the_field("nav_link_5")?></a></li>
+                <li><a href="#contacts" class="nav-link"><?php the_field("nav_link_6")?></a></li>
+                <li><a href="#news" class="nav-link"><?php the_field("nav_link_7")?></a></li>
             </ul>
         </div>
     </nav>

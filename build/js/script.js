@@ -1,18 +1,14 @@
-document.addEventListener('DOMContentLoaded', () => {
-    console.log('theme/script.js loaded');
-    const themeToggle = document.querySelector('.theme-toggle');
-    const body = document.body;
+const themeToggle = document.querySelector('.theme-toggle');
+        const body = document.body;
 
-    if (themeToggle) {
         themeToggle.addEventListener('click', () => {
             body.classList.toggle('dark-theme');
             const isDark = body.classList.contains('dark-theme');
             themeToggle.textContent = isDark ? '☀️ Світла тема' : '🌙 Темна тема';
         });
-    }
 
-    const scrollToTopBtn = document.querySelector('.scroll-to-top');
-    if (scrollToTopBtn) {
+        const scrollToTopBtn = document.querySelector('.scroll-to-top');
+        
         window.addEventListener('scroll', () => {
             if (window.pageYOffset > 300) {
                 scrollToTopBtn.style.display = 'block';
@@ -27,7 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 behavior: 'smooth'
             });
         });
-    }
 
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
@@ -63,57 +58,52 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
 
-    window.addEventListener('scroll', updateActiveNavLink);
+        window.addEventListener('scroll', updateActiveNavLink);
+    
+        updateActiveNavLink();
 
-    updateActiveNavLink();
+        // Прокрутка до контактів при натисканні на кнопку "Долучитися"
+        const ctaButton = document.querySelector('.cta-button');
+        const contactsSection = document.querySelector('#contacts');
 
-    // Contact modal logic
-    const openContactBtn = document.getElementById('open-contact-form');
-    const contactModal = document.getElementById('contact-modal');
-    const contactModalClose = document.getElementById('contact-modal-close');
-    const contactModalOverlay = document.getElementById('contact-modal-overlay');
-    const contactForm = document.getElementById('contact-form');
+        ctaButton.addEventListener('click', () => {
+            contactsSection.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        });
 
-        function openContactModal() {
-            if (!contactModal) return;
-                console.log('openContactModal called');
-            contactModal.classList.add('is-open');
-            contactModal.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden';
-            // focus the first input
-            const first = contactModal.querySelector('input, textarea, button');
-            if (first) first.focus();
-        }
+        // Відкриття модального вікна з формою контактів
+        const contactButton = document.querySelector('.contact-button');
+        const modal = document.getElementById('contactModal');
+        const closeModal = document.querySelector('.close-modal');
+        
+        contactButton.addEventListener('click', () => {
+            modal.style.display = 'block';
+        });
+        
+        closeModal.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+        
+        // Закриття модального вікна при кліку поза ним
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
 
-        function closeContactModal() {
-            if (!contactModal) return;
-            contactModal.classList.remove('is-open');
-            contactModal.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
-        }
-
-        if (openContactBtn) {
-            openContactBtn.addEventListener('click', openContactModal);
-        }
-        if (contactModalClose) {
-            contactModalClose.addEventListener('click', closeContactModal);
-        }
-        if (contactModalOverlay) {
-            contactModalOverlay.addEventListener('click', closeContactModal);
-        }
-
-    // close on ESC
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeContactModal();
-    });
-
-    if (contactForm) {
+        // Обробка відправки форми
+        const contactForm = document.querySelector('.contact-form');
         contactForm.addEventListener('submit', (e) => {
             e.preventDefault();
-            // simple demo behaviour: close modal and reset
-            closeContactModal();
+            alert('Дякуємо за ваше повідомлення! Ми зв\'яжемося з вами найближчим часом.');
+            modal.style.display = 'none';
             contactForm.reset();
-            alert('Message sent (demo)');
         });
-    }
-});
+
+
+
+{/* <img src="<?php echo get_template_directory_uri(); ?>./build/photos/hero-image.png" alt="", style="width: 860px;"></img>
+
+ <img src="<?php echo get_template_directory_uri(); ?>./build/photos/photo_8.png" alt="Олена Коваль"> */}

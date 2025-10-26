@@ -5,7 +5,7 @@
 }
 
 body {
-    font-family: "Roboto", sans-serif;
+    font-family: 'Roboto', sans-serif;
     line-height: 1.6;
     color: #333;
     background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
@@ -22,35 +22,35 @@ body {
     background: linear-gradient(135deg, #0061c9 0%, #004a9f 100%);
     color: white;
     padding: 40px 0;
-    position: relative;
+  position: relative;
     z-index: 100;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
 .header .theme-toggle {
-    position: absolute;
+  position: absolute;
     right: 0;
     top: 0;
 }
 
 .header-content {
     display: flex;
-    justify-content: center;
+  justify-content: center;
     align-items: flex-start;
     flex-wrap: wrap;
     gap: 20px;
-    position: relative;
+  position: relative;
 }
 
 .logo-section {
-    text-align: center;
+  text-align: center;
     flex: 1;
     max-width: 600px;
 }
 
 .logo-section h1 {
     font-size: 2.8rem;
-    font-weight: 700;
+  font-weight: 700;
     margin-bottom: 8px;
     line-height: 1.1;
 }
@@ -67,12 +67,12 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.3);
     color: #0061c9;
     padding: 12px 24px;
-    border-radius: 6px;
+  border-radius: 6px;
     cursor: pointer;
     font-size: 1.1rem;
-    font-weight: 400;
+  font-weight: 400;
     transition: all 0.3s ease;
-    white-space: nowrap;
+  white-space: nowrap;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
@@ -94,7 +94,7 @@ body {
 .nav-menu {
     display: flex;
     list-style: none;
-    justify-content: center;
+  justify-content: center;
     flex-wrap: wrap;
     gap: 40px;
     margin: 0;
@@ -104,7 +104,7 @@ body {
 .nav-menu a {
     color: white;
     text-decoration: none;
-    font-weight: 400;
+  font-weight: 400;
     font-size: 1.1rem;
     transition: all 0.3s ease;
     padding: 10px 0;
@@ -121,17 +121,17 @@ body {
 }
 
 .hero {
-    position: relative;
+  position: relative;
     min-height: 600px;
     display: flex;
-    align-items: center;
+  align-items: center;
     background: transparent;
     overflow: hidden;
     padding: 60px 0;
 }
 
 .hero-background {
-    position: absolute;
+  position: absolute;
     top: 0;
     left: 0;
     right: 0;
@@ -141,7 +141,7 @@ body {
 }
 
 .hero-content {
-    position: relative;
+  position: relative;
     z-index: 2;
     text-align: center;
     max-width: 1000px;
@@ -160,16 +160,15 @@ body {
 .hero-image {
     width: 100%;
     height: 300px;
-    background:
-        linear-gradient(135deg, rgba(0, 97, 201, 0.8), rgba(0, 74, 159, 0.8)),
-        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300"><rect width="100%" height="100%" fill="%23f0f0f0"/><circle cx="200" cy="150" r="50" fill="%23ddd"/><circle cx="600" cy="150" r="50" fill="%23ddd"/><rect x="100" y="100" width="600" height="100" fill="%23e0e0e0" rx="10"/></svg>');
+    background: linear-gradient(135deg, rgba(0, 97, 201, 0.8), rgba(0, 74, 159, 0.8)), 
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300"><rect width="100%" height="100%" fill="%23f0f0f0"/><circle cx="200" cy="150" r="50" fill="%23ddd"/><circle cx="600" cy="150" r="50" fill="%23ddd"/><rect x="100" y="100" width="600" height="100" fill="%23e0e0e0" rx="10"/></svg>');
     background-size: cover;
     background-position: center;
     border-radius: 15px;
     margin-bottom: 30px;
     display: flex;
-    align-items: center;
-    justify-content: center;
+  align-items: center;
+  justify-content: center;
     color: white;
     font-size: 1.2rem;
     font-weight: 600;
@@ -177,7 +176,7 @@ body {
 
 .hero-title {
     font-size: 2.5rem;
-    font-weight: 700;
+  font-weight: 700;
     color: #000;
     margin-bottom: 20px;
     line-height: 1.2;
@@ -211,7 +210,7 @@ body {
 
 .section-title {
     font-size: 2.5rem;
-    font-weight: 700;
+  font-weight: 700;
     color: #0061c9;
     text-align: center;
     margin-bottom: 40px;
@@ -219,8 +218,8 @@ body {
 }
 
 .section-title::after {
-    content: "";
-    position: absolute;
+    content: '';
+  position: absolute;
     bottom: -10px;
     left: 50%;
     transform: translateX(-50%);
@@ -270,7 +269,7 @@ body {
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
     border-left: 5px solid #007bff;
-    position: relative;
+  position: relative;
 }
 
 .feature-card:hover {
@@ -319,7 +318,7 @@ body {
 
 .news-card h3 {
     font-size: 1.3rem;
-    font-weight: 700;
+  font-weight: 700;
     color: #0061c9;
     margin-bottom: 15px;
 }
@@ -349,7 +348,7 @@ body {
 
 .demo-form {
     display: flex;
-    justify-content: center;
+  justify-content: center;
     gap: 15px;
     flex-wrap: wrap;
     max-width: 600px;
@@ -404,7 +403,7 @@ body {
 
 .faq-item {
     display: flex;
-    align-items: center;
+  align-items: center;
     gap: 15px;
     padding: 20px;
     margin-bottom: 15px;
@@ -469,7 +468,7 @@ body {
 .contacts-section {
     padding: 80px 0;
     background: white;
-    text-align: center;
+  text-align: center;
     margin: 40px 0;
     border-radius: 20px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
@@ -505,7 +504,7 @@ body {
 .team-section {
     padding: 80px 0;
     background: #f8fbff;
-    text-align: center;
+  text-align: center;
     margin: 40px 0;
     border-radius: 20px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
@@ -551,8 +550,8 @@ body {
 }
 
 .member-photo::after {
-    content: "👤";
-    position: absolute;
+    content: '👤';
+  position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
@@ -562,7 +561,7 @@ body {
 
 .team-member h3 {
     font-size: 1.2rem;
-    font-weight: 700;
+  font-weight: 700;
     color: #0061c9;
     margin-bottom: 8px;
 }
@@ -575,7 +574,7 @@ body {
 .footer {
     background: #003e80;
     color: white;
-    text-align: center;
+  text-align: center;
     padding: 30px 0;
 }
 
@@ -692,81 +691,81 @@ body {
     .container {
         padding: 0 15px;
     }
-
+    
     .header-content {
-        flex-direction: column;
+  flex-direction: column;
         text-align: center;
         gap: 15px;
     }
-
+    
     .theme-toggle {
         position: static;
         margin-top: 10px;
     }
-
+    
     .logo-section h1 {
         font-size: 2.2rem;
     }
-
+    
     .subtitle {
         font-size: 1.1rem;
     }
-
+    
     .theme-toggle {
         font-size: 1rem;
         padding: 10px 20px;
     }
-
+    
     .nav-menu {
         gap: 20px;
     }
-
+    
     .nav-menu a {
         font-size: 1rem;
         padding: 8px 0;
     }
-
+    
     .hero-title {
         font-size: 2.2rem;
     }
-
+    
     .hero-description {
         font-size: 1.1rem;
     }
-
+    
     .section-title {
         font-size: 2rem;
     }
-
+    
     .features-grid {
         grid-template-columns: 1fr;
         gap: 20px;
     }
-
+    
     .news-grid {
         grid-template-columns: 1fr;
     }
-
+    
     .demo-form {
-        flex-direction: column;
-        align-items: center;
+  flex-direction: column;
+  align-items: center;
     }
-
+    
     .email-input {
         min-width: 100%;
         max-width: 400px;
     }
-
+    
     .reviews-grid {
         grid-template-columns: 1fr;
     }
-
+    
     .team-grid {
         grid-template-columns: repeat(2, 1fr);
         grid-template-rows: repeat(4, 1fr);
         gap: 20px;
     }
-
+    
     .scroll-to-top {
         bottom: 20px;
         right: 20px;
@@ -780,120 +779,191 @@ body {
     .logo-section h1 {
         font-size: 1.8rem;
     }
-
+    
     .subtitle {
         font-size: 1rem;
     }
-
+    
     .theme-toggle {
         font-size: 0.9rem;
         padding: 8px 16px;
     }
-
+    
     .nav-menu {
         gap: 15px;
     }
-
+    
     .nav-menu a {
         font-size: 0.9rem;
     }
-
+    
     .hero-title {
         font-size: 1.8rem;
     }
-
+    
     .section-title {
         font-size: 1.8rem;
     }
-
+    
     .feature-card,
     .news-card,
     .review-card,
     .team-member {
         padding: 20px;
     }
-
+    
     .team-grid {
         grid-template-columns: 1fr;
         grid-template-rows: repeat(8, 1fr);
     }
 }
 
-/* Contact modal styles */
-.contact-modal {
+/* Модальне вікно */
+.modal {
     display: none;
-}
-.contact-modal.is-open {
-    display: block;
     position: fixed;
-    inset: 0;
-    z-index: 9999;
+    z-index: 1001;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
 }
-.contact-modal__overlay {
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
+
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+    animation: slideDown 0.3s ease;
 }
-.contact-modal__dialog {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    background: #fff;
-    padding: 22px;
-    width: 360px;
-    max-width: calc(100% - 32px);
-    border-radius: 8px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
-.contact-modal__close {
+
+.close-modal {
     position: absolute;
-    right: 8px;
-    top: 8px;
-    background: transparent;
-    border: none;
-    font-size: 22px;
+    right: 20px;
+    top: 15px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #999;
     cursor: pointer;
+    transition: color 0.3s ease;
 }
-.contact-modal__form {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-.contact-modal__form label {
-    font-size: 0.9rem;
+
+.close-modal:hover {
     color: #333;
 }
-.contact-modal__form input,
-.contact-modal__form textarea {
-    border: 1px solid #d0d7de;
-    padding: 10px 12px;
-    border-radius: 6px;
-    font-size: 0.95rem;
-    outline: none;
+
+.modal-content h2 {
+    color: #0061c9;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    text-align: center;
 }
-.contact-modal__send {
-    background: #0d6efd;
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: -10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Roboto', sans-serif;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.send-button {
+    background: #007bff;
     color: white;
     border: none;
-    padding: 10px 14px;
-    border-radius: 6px;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
     cursor: pointer;
-}
-.contact-modal__send:hover {
-    background: #0b5ed7;
-}
-
-/* Приховуємо форму за замовчуванням */
-#contactForm {
-    display: none;
-    padding: 20px;
-    border: 1px solid #ccc;
-    max-width: 400px;
-    margin-top: 20px;
+    transition: all 0.3s ease;
+    margin-top: 10px;
 }
 
-/* Додатковий клас, який ми додаватимемо за допомогою JS, щоб показати форму */
-.is-visible {
-    display: block; /* або display: flex, залежно від вашого макета */
+.send-button:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+/* Темна тема для модального вікна */
+.dark-theme .modal-content {
+    background-color: #2d2d2d;
+}
+
+.dark-theme .modal-content h2 {
+    color: #4a9eff;
+}
+
+.dark-theme .contact-form label {
+    color: #e0e0e0;
+}
+
+.dark-theme .contact-form input,
+.dark-theme .contact-form textarea {
+    background-color: #1a1a1a;
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+.dark-theme .close-modal {
+    color: #999;
+}
+
+.dark-theme .close-modal:hover {
+    color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+    .modal-content {
+        margin: 10% auto;
+        padding: 30px 20px;
+        width: 95%;
+    }
+    
+    .modal-content h2 {
+        font-size: 1.5rem;
+    }
 }
